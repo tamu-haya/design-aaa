@@ -1,4 +1,4 @@
-labels: [a: type | improvement]
+labels: ["a: type | improvement"]
 
 body:
   - type: "textarea"
