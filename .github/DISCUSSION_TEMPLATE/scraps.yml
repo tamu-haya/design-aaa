@@ -1,0 +1,45 @@
+labels: [a: type | improvement]
+
+body:
+  - type: "textarea"
+    id: "overview"
+    attributes:
+      label: "Overview"
+      description: "Describe your ideas clearly and concisely."
+    validations:
+      required: true
+
+  - type: "textarea"
+    id: "details"
+    attributes:
+      label: "Details"
+      description: "Describe if it could not be fully explained in the Overview."
+      value: "Nothing in particular."
+    validations:
+      required: true
+
+  - type: "textarea"
+    id: "benefits"
+    attributes:
+      label: "Benefits"
+      description: "Describe the benefits if this idea is adopted."
+    validations:
+      required: true
+
+  - type: "textarea"
+    id: "concerns"
+    attributes:
+      label: "Concerns"
+      description: "Describe any concerns and potential problems with this idea."
+      value: "Nothing in particular."
+    validations:
+      required: true
+
+  - type: "textarea"
+    id: "additional-information"
+    attributes:
+      label: "Additional information"
+      description: "Describe any additional information you would like to share."
+      value: "Nothing in particular."
+    validations:
+      required: true
